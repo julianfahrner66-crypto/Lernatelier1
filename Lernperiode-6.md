@@ -186,14 +186,9 @@ Planen Sie 3 bis 5 **klar messbare** Arbeitspakete.
 Umfang: ca. 30 - 60 Minuten je Arbeitspaket
 Markieren Sie beendete Arbeitspakete mit einem x.
 
-Beispiele:
-- [ ] noch nicht erledigte Aufgabe
-- [x] erledigte Aufgabe
--->
-
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
+- [ ] 5 Variablen mit let und const anlegen. 3 Unterschiede zu Python aufschreiben.
+- [ ] 3 kleine Programme mit if, einer for-Schleife und einer while-Schleife schreiben, die in der Konsole laufen.
+- [ ] 2 Python-Funktionen in JavaScript umschreiben und mit console.log testen.
 
 
 #### Tagesreflexion
